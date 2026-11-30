@@ -1,10 +1,29 @@
 {
-    "atualizado":  "2026-11-30T18:30:03.2545432Z",
+    "atualizado":  "2026-11-30T18:35:00.5450270Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4145486029037568",
+                         "titulo":  "Durante o BootCamp - Eu faço a diferença, a equipa 4EY destacou-se pela criatividade e capacidade de responder a uma necessidade real através do desenvolvimento do PortaPC, um carrinho destinado ao transporte de computadores portáteis.",
+                         "texto":  "O projeto surgiu da necessidade de transportar vários computadores de forma segura, organizada e eficiente. Para além dessa função, o PortaPC inclui uma extensão elétrica integrada que permite ligar e testar os computadores diretamente no carrinho, tornando o equipamento mais funcional e versátil.\nUm dos aspetos mais relevantes deste desafio foi o facto de o projeto se situar fora da área habitual de aprendizagem dos juniores. Apesar disso, a equipa demonstrou grande capacidade de adaptação, espírito de iniciativa e vontade de aprender, encarando o desafio com entusiasmo e determinação.",
+                         "autor":  "",
+                         "data":  "2026-11-30T17:53:42Z",
+                         "fotos":  [
+                                       "fotos/4145486029037568_3027501735936.jpg",
+                                       "fotos/4145486029037568_3027501744128.jpg",
+                                       "fotos/4145486029037568_3027501752320.jpg",
+                                       "fotos/4145486029037568_3027501760512.jpg",
+                                       "fotos/4145486029037568_3027501768704.jpg",
+                                       "fotos/4145486029037568_3027501776896.jpg",
+                                       "fotos/4145486029037568_3027501785088.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4144960013033472",
                          "titulo":  "\"Ver Para Além dos Olhos\" | Dia Internacional das Pessoas com Deficiência”",
@@ -616,24 +635,6 @@
                                        "fotos/4129739630739456_3017636741120.jpg",
                                        "fotos/4129739630739456_3017636749312.jpg",
                                        "fotos/4129739630739456_3017636773888.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4129407925796864",
-                         "titulo":  "Coaches do Pólo de Sever do Vouga da Escola Profissional de Aveiro presentes na Formação Inicial Presencial do Apps for Good.",
-                         "texto":  "As Coaches Ana Fernandes e Ana Gonçalves do Pólo de Sever do Vouga da EPA estiveram presentes na Formação Inicial Presencial do Apps for Good que decorreu no dia 13 de novembro, no Centro de Inovação Carlos Fiolhais na Maia.\nA Formação Inicial Presencial Apps for Good constituiu um momento de capacitação dirigido aos docentes participantes no programa, proporcionando o contacto com a metodologia Apps for Good e com as diferentes etapas do desenvolvimento de projetos de inovação e empreendedorismo social. Durante a sessão, os participantes exploraram estratégias para identificar problemas reais da comunidade, conceber soluções criativas com recurso à tecnologia e orientar os alunos na construção de projetos com impacto social.\nAtravés de atividades práticas, trabalho colaborativo e partilha de experiências, os formandos desenvolveram competências relacionadas com o design thinking, a resolução de problemas, a gestão de projetos e a utilização de ferramentas digitais, adquirindo conhecimentos essenciais para implementar o programa em contexto educativo e promover uma aprendizagem ativa, significativa e centrada no aluno.",
-                         "autor":  "",
-                         "data":  "2026-11-19T15:41:32Z",
-                         "fotos":  [
-                                       "fotos/4129407925796864_3017248784384.jpg",
-                                       "fotos/4129407925796864_3017248792576.jpg",
-                                       "fotos/4129407925796864_3017248800768.jpg",
-                                       "fotos/4129407925796864_3017248808960.jpg",
-                                       "fotos/4129407925796864_3017248817152.jpg",
-                                       "fotos/4129407925796864_3017248825344.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
