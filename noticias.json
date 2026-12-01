@@ -1,10 +1,36 @@
 {
-    "atualizado":  "2026-12-01T13:05:01.2036691Z",
+    "atualizado":  "2026-12-01T13:10:02.0165532Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4146643941367808",
+                         "titulo":  "I BootCamp_26_27 @4EM_Eu_Faço_a_Diferença.",
+                         "texto":  "#iluminação_natal_2026",
+                         "autor":  "",
+                         "data":  "2026-12-01T13:03:59Z",
+                         "fotos":  [
+                                       "fotos/4146643941367808_3028557242368.jpg",
+                                       "fotos/4146643941367808_3028557307904.jpg",
+                                       "fotos/4146643941367808_3028557422592.jpg",
+                                       "fotos/4146643941367808_3028557578240.jpg",
+                                       "fotos/4146643941367808_3028557668352.jpg",
+                                       "fotos/4146643941367808_3028557758464.jpg",
+                                       "fotos/4146643941367808_3028557824000.jpg",
+                                       "fotos/4146643941367808_3028557914112.jpg",
+                                       "fotos/4146643941367808_3028558077952.jpg",
+                                       "fotos/4146643941367808_3028558176256.jpg",
+                                       "fotos/4146643941367808_3028558700544.jpg",
+                                       "fotos/4146643941367808_3028558757888.jpg",
+                                       "fotos/4146643941367808_3028558856192.jpg",
+                                       "fotos/4146643941367808_3028558938112.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4145486029037568",
                          "titulo":  "Durante o BootCamp - Eu faço a diferença, a equipa 4EY destacou-se pela criatividade e capacidade de responder a uma necessidade real através do desenvolvimento do PortaPC, um carrinho destinado ao transporte de computadores portáteis.",
@@ -619,22 +645,6 @@
                          "data":  "2026-11-19T23:02:12Z",
                          "fotos":  [
 
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4129739630739456",
-                         "titulo":  "No dia 18 de Novembro, as equipas 4EM, 4EN, 4EO, 4EP participaram numa palestra dedicada ao Dia Nacional do Não Fumador, dinamizada pelo Dr. Gilberto Teixeira da Silva, Pneumologista do Hospital Infante D. Pedro.",
-                         "texto":  "Realizada no Creative Studio, entre 14:30 e as 15:15, esta sessão teve como principal objetivo sensibilizar e consciencializar os jovens para os riscos e consequências associados ao consumo de produtos de tabaco e nicotina, promovendo escolhas mais informadas e saudáveis.",
-                         "autor":  "",
-                         "data":  "2026-11-19T21:11:03Z",
-                         "fotos":  [
-                                       "fotos/4129739630739456_3017636732928.jpg",
-                                       "fotos/4129739630739456_3017636741120.jpg",
-                                       "fotos/4129739630739456_3017636749312.jpg",
-                                       "fotos/4129739630739456_3017636773888.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
