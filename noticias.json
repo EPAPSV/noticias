@@ -1,5 +1,5 @@
 {
-    "atualizado":  "2026-12-04T16:25:00.9093929Z",
+    "atualizado":  "2026-12-04T16:30:00.2877627Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
@@ -597,6 +597,29 @@
                          "fim":  ""
                      },
                      {
+                         "id":  "4138183682039808",
+                         "titulo":  "1º Bootcamp - Equipa 4EZ",
+                         "texto":  "A equipa de 1º ano, do Curso Curso Profissional de Técnico Instalador de Sistemas Térmicos de Energias Renováveis, já desenvolvem os projetos propostos para esta semana de Bootcamp. A saber:\n- A manutenção de cadeiras\n- Criação de Bancos exteriores\n- Planeamento de um espaço fechado, no exterior da escola\n- Criação de placas, em acrílico, de sinalização de salas\n- Elaboração de um documento de sugestões de melhoria\nTodos os juniores estão envolvidos na realização das tuas tarefas.\n#4ez #bootcamp",
+                         "autor":  "",
+                         "data":  "2026-11-25T16:59:28Z",
+                         "fotos":  [
+                                       "fotos/4138183682039808_3024198582272.jpg",
+                                       "fotos/4138183682039808_3024198590464.jpg",
+                                       "fotos/4138183682039808_3024198598656.jpg",
+                                       "fotos/4138183682039808_3024198606848.jpg",
+                                       "fotos/4138183682039808_3024198615040.jpg",
+                                       "fotos/4138183682039808_3024198623232.jpg",
+                                       "fotos/4138183682039808_3024198631424.jpg",
+                                       "fotos/4138183682039808_3024198639616.jpg",
+                                       "fotos/4138183682039808_3024198647808.jpg",
+                                       "fotos/4138183682039808_3024198656000.jpg",
+                                       "fotos/4138183682039808_3024198664192.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
+                     {
                          "id":  "4138178012798976",
                          "titulo":  "BootCamp \"Encontro de Saberes - Equipa EQ",
                          "texto":  "A equipa 4EQ está a viver uma semana intensa de aprendizagem, colaboração e desenvolvimento de projetos durante o seu primeiro BootCamp, o \"Encontro de Saberes\", subordinado ao tema \"Eu Faço a Diferença\".\nAo longo desta semana, os juniores encontram-se organizados em grupos de trabalho responsáveis por diferentes desafios do projeto \"Natal de SeVER no Polo\". Enquanto uns registam evidências, organizam o portefólio e atualizam a documentação dos projetos, outros trabalham na validação de desenhos técnicos, na integração dos componentes da Chaminé Inteligente do Pai Natal e do sistema de motorização do Carrossel de Natal.\nParalelamente, outros grupos desenvolvem os cálculos técnicos necessários à validação dos projetos, como a Memória de Cálculo, e preparam os materiais gráficos, lançam a campanha de divulgação e organizam a animação do evento.\n✨ Está em desenvolvimento um projeto que pretende reforçar a identidade do Polo de Sever do Vouga e valorizar o sentimento de pertença à comunidade escolar.\nTrata-se de uma iniciativa construída pelos juniores, inspirada nas experiências, nos valores e no espírito que caracteriza o Polo. Por agora, fica apenas levantado um pouco do véu sobre este desafio criativo que está a mobilizar a equipa e que procurará deixar uma marca duradoura na história da nossa comunidade educativa.\n👀 Fiquem atentos... em breve revelaremos mais novidades!",
@@ -607,6 +630,33 @@
                                        "fotos/4138178012798976_3023128313856.jpg",
                                        "fotos/4138178012798976_3023128322048.jpg",
                                        "fotos/4138178012798976_3023128330240.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
+                     {
+                         "id":  "4137928490893312",
+                         "titulo":  "SkillLabs da equipa 4EO",
+                         "texto":  "",
+                         "autor":  "",
+                         "data":  "2026-11-25T12:45:57Z",
+                         "fotos":  [
+                                       "fotos/4137928490893312_3022825119744.jpg",
+                                       "fotos/4137928490893312_3022825381888.jpg",
+                                       "fotos/4137928490893312_3022825578496.jpg",
+                                       "fotos/4137928490893312_3022827585536.jpg",
+                                       "fotos/4137928490893312_3022827839488.jpg",
+                                       "fotos/4137928490893312_3022828134400.jpg",
+                                       "fotos/4137928490893312_3022828691456.jpg",
+                                       "fotos/4137928490893312_3022828756992.jpg",
+                                       "fotos/4137928490893312_3022865088512.jpg",
+                                       "fotos/4137928490893312_3022865162240.jpg",
+                                       "fotos/4137928490893312_3022865416192.jpg",
+                                       "fotos/4137928490893312_3022866006016.jpg",
+                                       "fotos/4137928490893312_3022866055168.jpg",
+                                       "fotos/4137928490893312_3022866300928.jpg",
+                                       "fotos/4137928490893312_3022866817024.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
@@ -625,57 +675,6 @@
                                        "fotos/4136740871585792_3021835280384.jpg",
                                        "fotos/4136740871585792_3021836034048.jpg",
                                        "fotos/4136740871585792_3021837533184.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4136729029607424",
-                         "titulo":  "2.º dia de SkillLABS no Pólo | Equipas 4EQ, 4EZ, e T3AU",
-                         "texto":  "Hoje foi mais um dia de partilha, dedicação e demonstração do excelente trabalho desenvolvido pelas nossas equipas.\nCada apresentação reflete o empenho, o profissionalismo, o espírito de equipa e a paixão colocados em cada desafio. São estes momentos que mostram o valor do trabalho que se constrói diariamente, em conjunto!\nParabéns a todas as equipas pelo excelente trabalho, pela entrega e pela qualidade demonstrada.\n#psv #t3au #4eq #4ez #skilllabs #epa",
-                         "autor":  "",
-                         "data":  "2026-11-24T16:54:24Z",
-                         "fotos":  [
-                                       "fotos/4136729029607424_3021831610368.jpg",
-                                       "fotos/4136729029607424_3021831618560.jpg",
-                                       "fotos/4136729029607424_3021831626752.jpg",
-                                       "fotos/4136729029607424_3021831634944.jpg",
-                                       "fotos/4136729029607424_3021831643136.jpg",
-                                       "fotos/4136729029607424_3021831651328.jpg",
-                                       "fotos/4136729029607424_3021831659520.jpg",
-                                       "fotos/4136729029607424_3021831675904.jpg",
-                                       "fotos/4136729029607424_3021831684096.jpg",
-                                       "fotos/4136729029607424_3021831692288.jpg",
-                                       "fotos/4136729029607424_3021831700480.jpg",
-                                       "fotos/4136729029607424_3021831708672.jpg",
-                                       "fotos/4136729029607424_3021831716864.jpg",
-                                       "fotos/4136729029607424_3021831725056.jpg",
-                                       "fotos/4136729029607424_3021831733248.jpg",
-                                       "fotos/4136729029607424_3021831741440.jpg",
-                                       "fotos/4136729029607424_3021831749632.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4136498100469760",
-                         "titulo":  "SkillLabs da equipa 4EQ",
-                         "texto":  "",
-                         "autor":  "",
-                         "data":  "2026-11-24T13:04:59Z",
-                         "fotos":  [
-                                       "fotos/4136498100469760_3021562314752.jpg",
-                                       "fotos/4136498100469760_3021562470400.jpg",
-                                       "fotos/4136498100469760_3021562544128.jpg",
-                                       "fotos/4136498100469760_3021562658816.jpg",
-                                       "fotos/4136498100469760_3021562716160.jpg",
-                                       "fotos/4136498100469760_3021562757120.jpg",
-                                       "fotos/4136498100469760_3021562822656.jpg",
-                                       "fotos/4136498100469760_3021562929152.jpg",
-                                       "fotos/4136498100469760_3021562986496.jpg",
-                                       "fotos/4136498100469760_3021563052032.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
