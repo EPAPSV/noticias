@@ -1,5 +1,5 @@
 {
-    "atualizado":  "2026-12-04T16:15:00.8786728Z",
+    "atualizado":  "2026-12-04T16:20:01.8835354Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
@@ -98,6 +98,24 @@
                          "fim":  ""
                      },
                      {
+                         "id":  "4146650317127680",
+                         "titulo":  "#t3au_iluminação_exterior_mirtilos.",
+                         "texto":  "#e_vamos_continuar_a_fazer.",
+                         "autor":  "",
+                         "data":  "2026-12-01T13:10:19Z",
+                         "fotos":  [
+                                       "fotos/4146650317127680_3028566540288.jpg",
+                                       "fotos/4146650317127680_3028566605824.jpg",
+                                       "fotos/4146650317127680_3028566745088.jpg",
+                                       "fotos/4146650317127680_3028566802432.jpg",
+                                       "fotos/4146650317127680_3028566884352.jpg",
+                                       "fotos/4146650317127680_3028567040000.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
+                     {
                          "id":  "4146643941367808",
                          "titulo":  "I BootCamp_26_27 @4EM_Eu_Faço_a_Diferença.",
                          "texto":  "#iluminação_natal_2026",
@@ -118,6 +136,27 @@
                                        "fotos/4146643941367808_3028558757888.jpg",
                                        "fotos/4146643941367808_3028558856192.jpg",
                                        "fotos/4146643941367808_3028558938112.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
+                     {
+                         "id":  "4146636119031808",
+                         "titulo":  "I Skillabs 26_27_ @4EM @Instalações_Eléctricas",
+                         "texto":  "",
+                         "autor":  "",
+                         "data":  "2026-12-01T12:56:12Z",
+                         "fotos":  [
+                                       "fotos/4146636119031808_3028547919872.jpg",
+                                       "fotos/4146636119031808_3028547969024.jpg",
+                                       "fotos/4146636119031808_3028548083712.jpg",
+                                       "fotos/4146636119031808_3028548206592.jpg",
+                                       "fotos/4146636119031808_3028548272128.jpg",
+                                       "fotos/4146636119031808_3028548329472.jpg",
+                                       "fotos/4146636119031808_3028548395008.jpg",
+                                       "fotos/4146636119031808_3028548403200.jpg",
+                                       "fotos/4146636119031808_3028548452352.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
@@ -637,40 +676,6 @@
                                        "fotos/4136498100469760_3021562929152.jpg",
                                        "fotos/4136498100469760_3021562986496.jpg",
                                        "fotos/4136498100469760_3021563052032.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4135261965934592",
-                         "titulo":  "Dimensionamento da Ponte de Santiago - Sever do Vouga",
-                         "texto":  "A equipa 4EZ, do Curso Profissional de Técnico/a de Sistemas Térmicos de Energias Renováveis, realizou uma atividade na Ecopista, no âmbito da disciplina de Matemática, com o objetivo de realizar o dimensionamento da ponte e o planeamento de uma possível estrutura de Natal que se se estenderia em 60% do seu comprimento.\nOs juniores foram desafiados a fazer as medições, somente com o uso de uma fita métrica de 3 metros. Com o planeamento inicial a apontar para o cálculo do comprimento da estrutura, do número de LED´s que a mesma teria na sua totalidade e o orçamento da mesma, os juniores foram capazes de realizar a atividade com sucesso, com motivação e competência.\n#4ez",
-                         "autor":  "",
-                         "data":  "2026-11-23T16:37:00Z",
-                         "fotos":  [
-                                       "fotos/4135261965934592_3020564897792.jpg",
-                                       "fotos/4135261965934592_3020564914176.jpg",
-                                       "fotos/4135261965934592_3020564930560.jpg",
-                                       "fotos/4135261965934592_3020564938752.jpg",
-                                       "fotos/4135261965934592_3020564946944.jpg",
-                                       "fotos/4135261965934592_3020564955136.jpg",
-                                       "fotos/4135261965934592_3020564963328.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4135241543942144",
-                         "titulo":  "1.º Momento SkillLABS - Equipa T2BN",
-                         "texto":  "A equipa 4ER, do Curso de Educação e Formação de Eletromecânico/a de Manutenção Industrial - Tipo 2, 2º ano, realizou a sua apresentação no âmbito do 1º SkillLabs da época.\nParabéns Equipa!\n#t2bn #skilllabs",
-                         "autor":  "",
-                         "data":  "2026-11-23T16:16:43Z",
-                         "fotos":  [
-                                       "fotos/4135241543942144_3020539691008.jpg",
-                                       "fotos/4135241543942144_3020539699200.jpg",
-                                       "fotos/4135241543942144_3020539723776.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
