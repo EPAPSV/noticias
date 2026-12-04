@@ -1,10 +1,30 @@
 {
-    "atualizado":  "2026-12-04T14:35:00.1358088Z",
+    "atualizado":  "2026-12-04T14:40:01.0559719Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4150969897033728",
+                         "titulo":  "4. º dia de SkillLABS no Pólo | Equipas 4EN, 4FA e 4EP",
+                         "texto":  "Os dias passam rápidos quando mostramos “O Que Fazemos”.\nHoje as equipas do Profissional mostraram que “sabem fazer” .\nOs juniores fazem e mostram competência com muita confiança e criatividade nas apresentações para serem avaliados.\n#skilllabs #4en #4fa #4ep #psv #epa",
+                         "autor":  "",
+                         "data":  "2026-12-04T12:41:26Z",
+                         "fotos":  [
+                                       "fotos/4150969897033728_3024571523072.jpg",
+                                       "fotos/4150969897033728_3024571572224.jpg",
+                                       "fotos/4150969897033728_3024571613184.jpg",
+                                       "fotos/4150969897033728_3024571662336.jpg",
+                                       "fotos/4150969897033728_3024571727872.jpg",
+                                       "fotos/4150969897033728_3024571801600.jpg",
+                                       "fotos/4150969897033728_3024571858944.jpg",
+                                       "fotos/4150969897033728_3024571899904.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4146643941367808",
                          "titulo":  "I BootCamp_26_27 @4EM_Eu_Faço_a_Diferença.",
@@ -632,19 +652,6 @@
                                        "fotos/4131099839004672_3018922926080.jpg",
                                        "fotos/4131099839004672_3018923016192.jpg",
                                        "fotos/4131099839004672_3018923106304.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4129851518828544",
-                         "titulo":  "(sem texto)",
-                         "texto":  "",
-                         "autor":  "",
-                         "data":  "2026-11-19T23:02:12Z",
-                         "fotos":  [
-
                                    ],
                          "fixa":  false,
                          "inicio":  "",
