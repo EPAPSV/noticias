@@ -1,10 +1,49 @@
 {
-    "atualizado":  "2026-12-05T06:00:01.7128794Z",
+    "atualizado":  "2026-12-05T06:05:01.2495702Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4151629246275584",
+                         "titulo":  "Atividades Educativas e Letivas Presenciais (AELP) nas EPEP MOTINDRE e SICARPO com os juniores RAFAEL AFONSO MOTRINDE) VASCO NEVES (SICARPO ) da equipa 4EG - Curso Profissional Instalador Térmico das Energias Renováveis.",
+                         "texto":  "Os juniores a preparar e organizar o projeto PAP.\nTudo é desenvolvido para assumir como profissional no mercado de trabalho.\n#ae2ep #4eg #epa #praticar",
+                         "autor":  "",
+                         "data":  "2026-12-04T23:36:26Z",
+                         "fotos":  [
+
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
+                     {
+                         "id":  "4151364039270400",
+                         "titulo":  "📣Encontro Nacional das Escolas Embaixadoras do Parlamento Europeu.🇪🇺",
+                         "texto":  "10 anos de EPAS Portugal!🇵🇹\nNo dia 28 de novembro, o Pólo de Sever do Vouga da Escola Profissional de Aveiro, representado pela Professora Elisabete Lopes, esteve presente no Encontro Nacional das Escolas Embaixadoras do Parlamento Europeu (EPAS), em Aveiro, num edição especial pela celebração de uma década do Programa em Portugal.\nFoi um dia de formação, partilha de projetos e debate sobre a cidadania europeia e desinformação, culminando na entrega oficial das Placas e dos certificados de participação do ano letivo 2025-2026.\nContinuamos comprometidos em levar a Europa à sala de aula e formar jovens ativos, participativos e informados!\n#epas\n#póloseverdovouga-epa\n#escolasembaixadoras #parlamentoeuropeu\n#cidadaniaeuropeia",
+                         "autor":  "",
+                         "data":  "2026-12-04T19:12:58Z",
+                         "fotos":  [
+                                       "fotos/4151364039270400_3033182822400.jpg",
+                                       "fotos/4151364039270400_3033182969856.jpg",
+                                       "fotos/4151364039270400_3033183043584.jpg",
+                                       "fotos/4151364039270400_3033183076352.jpg",
+                                       "fotos/4151364039270400_3033183141888.jpg",
+                                       "fotos/4151364039270400_3033183232000.jpg",
+                                       "fotos/4151364039270400_3033183313920.jpg",
+                                       "fotos/4151364039270400_3033183436800.jpg",
+                                       "fotos/4151364039270400_3033183485952.jpg",
+                                       "fotos/4151364039270400_3033183543296.jpg",
+                                       "fotos/4151364039270400_3033183625216.jpg",
+                                       "fotos/4151364039270400_3033183674368.jpg",
+                                       "fotos/4151364039270400_3033183764480.jpg",
+                                       "fotos/4151364039270400_3033183789056.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4150969897033728",
                          "titulo":  "4. º dia de SkillLABS no Pólo | Equipas 4EN, 4FA e 4EP",
@@ -630,51 +669,6 @@
                                        "fotos/4138178012798976_3023128313856.jpg",
                                        "fotos/4138178012798976_3023128322048.jpg",
                                        "fotos/4138178012798976_3023128330240.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4137928490893312",
-                         "titulo":  "SkillLabs da equipa 4EO",
-                         "texto":  "",
-                         "autor":  "",
-                         "data":  "2026-11-25T12:45:57Z",
-                         "fotos":  [
-                                       "fotos/4137928490893312_3022825119744.jpg",
-                                       "fotos/4137928490893312_3022825381888.jpg",
-                                       "fotos/4137928490893312_3022825578496.jpg",
-                                       "fotos/4137928490893312_3022827585536.jpg",
-                                       "fotos/4137928490893312_3022827839488.jpg",
-                                       "fotos/4137928490893312_3022828134400.jpg",
-                                       "fotos/4137928490893312_3022828691456.jpg",
-                                       "fotos/4137928490893312_3022828756992.jpg",
-                                       "fotos/4137928490893312_3022865088512.jpg",
-                                       "fotos/4137928490893312_3022865162240.jpg",
-                                       "fotos/4137928490893312_3022865416192.jpg",
-                                       "fotos/4137928490893312_3022866006016.jpg",
-                                       "fotos/4137928490893312_3022866055168.jpg",
-                                       "fotos/4137928490893312_3022866300928.jpg",
-                                       "fotos/4137928490893312_3022866817024.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4136740871585792",
-                         "titulo":  "1.º SkillLABS | Mostra de Aprendizagens",
-                         "texto":  "Equipa T3AU - CEF - Manutenção Industrial - Eletromecânica\nA Equipa esteve durante a manhã a assistir às apresentações das Equipas 4EQ e 4EZ e, no período da tarde, subiram ao palco para evidenciar as suas aprendizagens desenvolvidas ao longo deste período inicial do Projecto Educativo.\nUm primeiro passo que revelou um desempenho muito positivo de toda a Equipa e de cada Juvenil do ponto de vista individual!\nParabéns especial a todos os Juvenis, mas também a todos os Coaches, bem como, a toda a equipa de colaboradores que contribuem continuada e consistentemente para o crescimento dos Juvenis!!!",
-                         "autor":  "",
-                         "data":  "2026-11-24T17:06:10Z",
-                         "fotos":  [
-                                       "fotos/4136740871585792_3021835255808.jpg",
-                                       "fotos/4136740871585792_3021835264000.jpg",
-                                       "fotos/4136740871585792_3021835272192.jpg",
-                                       "fotos/4136740871585792_3021835280384.jpg",
-                                       "fotos/4136740871585792_3021836034048.jpg",
-                                       "fotos/4136740871585792_3021837533184.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
