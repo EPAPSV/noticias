@@ -1,10 +1,29 @@
 {
-    "atualizado":  "2026-12-09T14:50:00.4017312Z",
+    "atualizado":  "2026-12-09T14:55:00.9513637Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4158316458475520",
+                         "titulo":  "🔧 Sessão de Trabalho Presencial | EPEP",
+                         "texto":  "📍 Motrinde, S.A. | Kailan Souza | 4EF\n3.º ano do Curso Profissional de Técnico de Soldadura\nNo âmbito da formação em contexto de trabalho, o júnior Kailan Souza encontra-se a aplicar e a consolidar as suas aprendizagens técnicas na área da soldadura, participando na preparação, montagem e soldadura de pequenas peças destinadas a estruturas metálicas de maiores dimensões, em aço-carbono.\n🛠️ Projeto PAP | Banco de Alumínio com Dois Degraus\nNo âmbito da sua Prova de Aptidão Profissional (PAP), o júnior irá desenvolver e construir um banco de alumínio com dois degraus, com 400 mm de largura e 450 mm de altura.\n🔹 Etapas de desenvolvimento:\n1. Planeamento e preparação dos materiais.\n2. Medição, marcação e corte dos componentes.\n3. Montagem e alinhamento da estrutura.\n4. Execução das operações de soldadura TIG em alumínio.\n5. Acabamentos e tratamento das superfícies.\n6. Verificação da estabilidade, segurança e funcionalidade do produto final.\nO júnior será responsável por todas as etapas do projeto, desde a preparação até à conclusão, contando com o acompanhamento e a supervisão do seu sénior.\n#4ef #ae2ep #epa #polodeseverdovouga #epoca2627 #soldadura#PAP#",
+                         "autor":  "",
+                         "data":  "2026-12-09T14:19:35Z",
+                         "fotos":  [
+                                       "fotos/4158316458475520_3037364133888.jpg",
+                                       "fotos/4158316458475520_3037364936704.jpg",
+                                       "fotos/4158316458475520_3037364953088.jpg",
+                                       "fotos/4158316458475520_3037364961280.jpg",
+                                       "fotos/4158316458475520_3037364969472.jpg",
+                                       "fotos/4158316458475520_3037365043200.jpg",
+                                       "fotos/4158316458475520_3037365067776.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4151629246275584",
                          "titulo":  "Atividades Educativas e Letivas Presenciais (AELP) nas EPEP MOTINDRE e SICARPO com os juniores RAFAEL AFONSO MOTRINDE) VASCO NEVES (SICARPO ) da equipa 4EG - Curso Profissional Instalador Térmico das Energias Renováveis.",
@@ -653,22 +672,6 @@
                                        "fotos/4138183682039808_3024198647808.jpg",
                                        "fotos/4138183682039808_3024198656000.jpg",
                                        "fotos/4138183682039808_3024198664192.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4138178012798976",
-                         "titulo":  "BootCamp \"Encontro de Saberes - Equipa EQ",
-                         "texto":  "A equipa 4EQ está a viver uma semana intensa de aprendizagem, colaboração e desenvolvimento de projetos durante o seu primeiro BootCamp, o \"Encontro de Saberes\", subordinado ao tema \"Eu Faço a Diferença\".\nAo longo desta semana, os juniores encontram-se organizados em grupos de trabalho responsáveis por diferentes desafios do projeto \"Natal de SeVER no Polo\". Enquanto uns registam evidências, organizam o portefólio e atualizam a documentação dos projetos, outros trabalham na validação de desenhos técnicos, na integração dos componentes da Chaminé Inteligente do Pai Natal e do sistema de motorização do Carrossel de Natal.\nParalelamente, outros grupos desenvolvem os cálculos técnicos necessários à validação dos projetos, como a Memória de Cálculo, e preparam os materiais gráficos, lançam a campanha de divulgação e organizam a animação do evento.\n✨ Está em desenvolvimento um projeto que pretende reforçar a identidade do Polo de Sever do Vouga e valorizar o sentimento de pertença à comunidade escolar.\nTrata-se de uma iniciativa construída pelos juniores, inspirada nas experiências, nos valores e no espírito que caracteriza o Polo. Por agora, fica apenas levantado um pouco do véu sobre este desafio criativo que está a mobilizar a equipa e que procurará deixar uma marca duradoura na história da nossa comunidade educativa.\n👀 Fiquem atentos... em breve revelaremos mais novidades!",
-                         "autor":  "",
-                         "data":  "2026-11-25T16:53:50Z",
-                         "fotos":  [
-                                       "fotos/4138178012798976_3023128305664.jpg",
-                                       "fotos/4138178012798976_3023128313856.jpg",
-                                       "fotos/4138178012798976_3023128322048.jpg",
-                                       "fotos/4138178012798976_3023128330240.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
