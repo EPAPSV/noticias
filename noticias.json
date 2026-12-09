@@ -1,10 +1,46 @@
 {
-    "atualizado":  "2026-12-09T15:35:00.5051484Z",
+    "atualizado":  "2026-12-09T15:40:01.2040306Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4158366307917824",
+                         "titulo":  "Construção e pintura do pórtico para a festa de Natal , equipa 4EN",
+                         "texto":  "",
+                         "autor":  "",
+                         "data":  "2026-12-09T15:09:06Z",
+                         "fotos":  [
+                                       "fotos/4158366307917824_3037448183808.jpg",
+                                       "fotos/4158366307917824_3037448486912.jpg",
+                                       "fotos/4158366307917824_3037448609792.jpg",
+                                       "fotos/4158366307917824_3037448732672.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
+                     {
+                         "id":  "4158357317632000",
+                         "titulo":  "🔧 Sessão de Trabalho Presencial | EPEP",
+                         "texto":  "📍 Motrinde, S.A. | Paulo Almeida | 4EF\n3.º ano do Curso Profissional de Técnico de Soldadura\nNo âmbito da formação em contexto de trabalho, o júnior Paulo Almeida encontra-se a aplicar e a consolidar as suas aprendizagens técnicas, participando em projetos que integram diferentes processos de montagem, ligação de materiais e construção de estruturas industriais.\n🏭 Projeto Industrial | Contentor Técnico para Bombagem e Armazenamento de Água\nAtualmente, o júnior participa no desenvolvimento de uma central hidropressora modular, instalada no interior de um contentor marítimo adaptado.\nEste sistema integra depósitos, bombas e uma rede de tubagem em PPR (Polipropileno), permitindo criar uma solução compacta e pré-montada para bombagem e armazenamento de água.\n🔹 Atividades desenvolvidas:\n- Preparação e organização dos materiais e componentes.\n- Medição, marcação e corte de tubagens em PPR.\n- Montagem e ligação de tubos e acessórios.\n- Utilização de uma polifusora PPR, equipamento que permite unir tubos e acessórios através de aquecimento e fusão térmica, a uma temperatura aproximada de 260 °C.\n- Aplicação de procedimentos de segurança e verificação das ligações realizadas.\nEsta experiência permite ao júnior contactar com diferentes tecnologias utilizadas na indústria, alargando as suas competências técnicas para além dos processos tradicionais de soldadura de metais.\n🛠️ Projeto PAP | Base Metálica para Discos Usados de Rebarbadora\nNo âmbito da sua Prova de Aptidão Profissional (PAP), o júnior irá desenvolver e construir uma base metálica em aço para armazenamento e organização de discos usados de rebarbadora.\nO projeto pretende criar uma solução prática e funcional para o ambiente de oficina, promovendo a organização do espaço de trabalho e a gestão adequada dos materiais utilizados.\n🔹 Etapas de desenvolvimento:\n1. Planeamento e preparação dos materiais.\n2. Medição, marcação e corte dos componentes.\n3. Montagem e alinhamento da estrutura.\n4. Execução das operações de soldadura MAG.\n5. Acabamentos e tratamento das superfícies.\n6. Verificação da estabilidade, segurança e funcionalidade do produto final.\nO júnior será responsável por todas as etapas do projeto, desde a preparação até à sua conclusão, contando com o acompanhamento e a supervisão do seu sénior.\n🎯 Aprender em Contexto Real de Trabalho\nA experiência proporcionada pela Motrinde, S.A. permite ao júnior aproximar as aprendizagens escolares da realidade industrial, desenvolver competências técnicas, reforçar a autonomia e assumir responsabilidades na concretização de projetos práticos.\n#4ef #ae2ep #epa #polodeseverdovouga #epoca2627 #soldadura#",
+                         "autor":  "",
+                         "data":  "2026-12-09T15:00:10Z",
+                         "fotos":  [
+                                       "fotos/4158357317632000_3037430890496.jpg",
+                                       "fotos/4158357317632000_3037431455744.jpg",
+                                       "fotos/4158357317632000_3037431971840.jpg",
+                                       "fotos/4158357317632000_3037432299520.jpg",
+                                       "fotos/4158357317632000_3037432864768.jpg",
+                                       "fotos/4158357317632000_3037433438208.jpg",
+                                       "fotos/4158357317632000_3037433446400.jpg",
+                                       "fotos/4158357317632000_3037433454592.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4158316458475520",
                          "titulo":  "🔧 Sessão de Trabalho Presencial | EPEP",
@@ -19,6 +55,25 @@
                                        "fotos/4158316458475520_3037364969472.jpg",
                                        "fotos/4158316458475520_3037365043200.jpg",
                                        "fotos/4158316458475520_3037365067776.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
+                     {
+                         "id":  "4157432831950848",
+                         "titulo":  "#4em_cpie_epa_psv_2026_2027_natal",
+                         "texto":  "Os juniores da equipa 4EM continuam a montar as iluminações das estruturas de Natal e, com muita imaginação, aproveitaram pneus inutilizados para criar um boneco de neve cheio de charme e criatividade. ☃️☃️☃️☃️⛄⛄⛄⛄",
+                         "autor":  "",
+                         "data":  "2026-12-08T23:41:47Z",
+                         "fotos":  [
+                                       "fotos/4157432831950848_3036583067648.jpg",
+                                       "fotos/4157432831950848_3036583124992.jpg",
+                                       "fotos/4157432831950848_3036583206912.jpg",
+                                       "fotos/4157432831950848_3036583239680.jpg",
+                                       "fotos/4157432831950848_3036583264256.jpg",
+                                       "fotos/4157432831950848_3036583305216.jpg",
+                                       "fotos/4157432831950848_3036583346176.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
@@ -588,90 +643,6 @@
                                        "fotos/4139262414102528_3024022765568.jpg",
                                        "fotos/4139262414102528_3024022839296.jpg",
                                        "fotos/4139262414102528_3024022953984.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4138416025436160",
-                         "titulo":  "(sem texto)",
-                         "texto":  "",
-                         "autor":  "",
-                         "data":  "2026-11-25T20:50:17Z",
-                         "fotos":  [
-                                       "fotos/4138416025436160_3023354544128.jpg",
-                                       "fotos/4138416025436160_3023354609664.jpg",
-                                       "fotos/4138416025436160_3023354675200.jpg",
-                                       "fotos/4138416025436160_3023354748928.jpg",
-                                       "fotos/4138416025436160_3023354798080.jpg",
-                                       "fotos/4138416025436160_3023354880000.jpg",
-                                       "fotos/4138416025436160_3023355117568.jpg",
-                                       "fotos/4138416025436160_3023355232256.jpg",
-                                       "fotos/4138416025436160_3023355281408.jpg",
-                                       "fotos/4138416025436160_3023355379712.jpg",
-                                       "fotos/4138416025436160_3023366324224.jpg",
-                                       "fotos/4138416025436160_3023366365184.jpg",
-                                       "fotos/4138416025436160_3023366438912.jpg",
-                                       "fotos/4138416025436160_3023366471680.jpg",
-                                       "fotos/4138416025436160_3023366692864.jpg",
-                                       "fotos/4138416025436160_3023366782976.jpg",
-                                       "fotos/4138416025436160_3023366873088.jpg",
-                                       "fotos/4138416025436160_3023366914048.jpg",
-                                       "fotos/4138416025436160_3023367020544.jpg",
-                                       "fotos/4138416025436160_3023367086080.jpg",
-                                       "fotos/4138416025436160_3023367151616.jpg",
-                                       "fotos/4138416025436160_3023367200768.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4138268102115328",
-                         "titulo":  "1° Bootcamps equipa T2BN",
-                         "texto":  "Preparação os acabamentos dos suportes para monitores e continuação das cadeiras.\n#t2bn #bootcamp#pSV",
-                         "autor":  "",
-                         "data":  "2026-11-25T18:23:20Z",
-                         "fotos":  [
-                                       "fotos/4138268102115328_3023220383744.jpg",
-                                       "fotos/4138268102115328_3023220514816.jpg",
-                                       "fotos/4138268102115328_3023220572160.jpg",
-                                       "fotos/4138268102115328_3023220604928.jpg",
-                                       "fotos/4138268102115328_3023220645888.jpg",
-                                       "fotos/4138268102115328_3023220670464.jpg",
-                                       "fotos/4138268102115328_3023220703232.jpg",
-                                       "fotos/4138268102115328_3023220719616.jpg",
-                                       "fotos/4138268102115328_3023220801536.jpg",
-                                       "fotos/4138268102115328_3023220858880.jpg",
-                                       "fotos/4138268102115328_3023220899840.jpg",
-                                       "fotos/4138268102115328_3023220948992.jpg",
-                                       "fotos/4138268102115328_3023221014528.jpg",
-                                       "fotos/4138268102115328_3023221153792.jpg",
-                                       "fotos/4138268102115328_3023221211136.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4138183682039808",
-                         "titulo":  "1º Bootcamp - Equipa 4EZ",
-                         "texto":  "A equipa de 1º ano, do Curso Curso Profissional de Técnico Instalador de Sistemas Térmicos de Energias Renováveis, já desenvolvem os projetos propostos para esta semana de Bootcamp. A saber:\n- A manutenção de cadeiras\n- Criação de Bancos exteriores\n- Planeamento de um espaço fechado, no exterior da escola\n- Criação de placas, em acrílico, de sinalização de salas\n- Elaboração de um documento de sugestões de melhoria\nTodos os juniores estão envolvidos na realização das tuas tarefas.\n#4ez #bootcamp",
-                         "autor":  "",
-                         "data":  "2026-11-25T16:59:28Z",
-                         "fotos":  [
-                                       "fotos/4138183682039808_3024198582272.jpg",
-                                       "fotos/4138183682039808_3024198590464.jpg",
-                                       "fotos/4138183682039808_3024198598656.jpg",
-                                       "fotos/4138183682039808_3024198606848.jpg",
-                                       "fotos/4138183682039808_3024198615040.jpg",
-                                       "fotos/4138183682039808_3024198623232.jpg",
-                                       "fotos/4138183682039808_3024198631424.jpg",
-                                       "fotos/4138183682039808_3024198639616.jpg",
-                                       "fotos/4138183682039808_3024198647808.jpg",
-                                       "fotos/4138183682039808_3024198656000.jpg",
-                                       "fotos/4138183682039808_3024198664192.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
