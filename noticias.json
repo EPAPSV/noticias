@@ -1,10 +1,35 @@
 {
-    "atualizado":  "2026-12-10T15:50:00.3640788Z",
+    "atualizado":  "2026-12-10T15:55:00.4211223Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4159693141843968",
+                         "titulo":  "Maratona de Cartas",
+                         "texto":  "A Maratona de Cartas é a maior iniciativa mundial de direitos humanos promovida pela Amnistia Internacional, mobilizando milhões de pessoas na defesa de quem vê os seus direitos ameaçados.\nEste ano, a campanha assinala 25 anos de mobilização internacional, inspirando milhões de pessoas a agir em apoio de quem vê os seus direitos ameaçados ou violados.\nDurante a semana de 30 de novembro a 4 de dezembro, o Pólo de Sever do Vouga da EPA associou-se ao projeto e durante a atividade, os nossos juniores dos Cursos Profissionais do 1.º e 2.º ano tiveram a oportunidade de conhecer diferentes causas, através de vídeos da Amnistia Internacional, e de participar ativamente na campanha, subscrevendo a iniciativa e escrevendo cartas de apoio que integram uma ação global de solidariedade e cidadania.\nPor detrás de cada carta houve tempo para conhecer uma história, fazer perguntas e pensar no que podemos fazer por alguém que, mesmo longe, merece ser ouvido e apoiado. Os nossos alunos juntaram as suas palavras às de tantas outras pessoas, com o desejo de que cheguem a quem delas precisa.",
+                         "autor":  "",
+                         "data":  "2026-12-10T13:07:11Z",
+                         "fotos":  [
+                                       "fotos/4159693141843968_3038664769536.jpg",
+                                       "fotos/4159693141843968_3038664785920.jpg",
+                                       "fotos/4159693141843968_3038664802304.jpg",
+                                       "fotos/4159693141843968_3038664810496.jpg",
+                                       "fotos/4159693141843968_3038664818688.jpg",
+                                       "fotos/4159693141843968_3038664835072.jpg",
+                                       "fotos/4159693141843968_3038664843264.jpg",
+                                       "fotos/4159693141843968_3038664851456.jpg",
+                                       "fotos/4159693141843968_3038664859648.jpg",
+                                       "fotos/4159693141843968_3038664867840.jpg",
+                                       "fotos/4159693141843968_3038664876032.jpg",
+                                       "fotos/4159693141843968_3038664884224.jpg",
+                                       "fotos/4159693141843968_3038664892416.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4158366307917824",
                          "titulo":  "Construção e pintura do pórtico para a festa de Natal , equipa 4EN",
@@ -623,26 +648,6 @@
                                        "fotos/4139365722324992_3024112672768.jpg",
                                        "fotos/4139365722324992_3024112803840.jpg",
                                        "fotos/4139365722324992_3024134594560.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4139262414102528",
-                         "titulo":  "1°SkiillLabs da equipa 4EN",
-                         "texto":  "",
-                         "autor":  "",
-                         "data":  "2026-11-26T10:51:05Z",
-                         "fotos":  [
-                                       "fotos/4139262414102528_3024022102016.jpg",
-                                       "fotos/4139262414102528_3024022134784.jpg",
-                                       "fotos/4139262414102528_3024022257664.jpg",
-                                       "fotos/4139262414102528_3024022503424.jpg",
-                                       "fotos/4139262414102528_3024022667264.jpg",
-                                       "fotos/4139262414102528_3024022765568.jpg",
-                                       "fotos/4139262414102528_3024022839296.jpg",
-                                       "fotos/4139262414102528_3024022953984.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
