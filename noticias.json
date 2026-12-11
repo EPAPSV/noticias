@@ -1,10 +1,51 @@
 {
-    "atualizado":  "2026-12-11T15:05:01.2130975Z",
+    "atualizado":  "2026-12-11T15:10:00.0687584Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4161260663095296",
+                         "titulo":  "Atividades Educativas e Letivas Presenciais (AELP) na entidade NAVIGATOR COMPANY - COMPLEXO INDUSTRIAL DE AVEIRO com o Júnior da equipa 4EG - Curso Profissional Instalador Térmico das Energias Renováveis.",
+                         "texto":  "O Júnior, FLAVIO , identifica e faz com independência as suas atribuições solicitadas como um técnico preparado para assumir a função dentro da entidade. comprometido e fazer cumprir o seu período de estágio .\nO seu projeto PAP foi identificado em visita técnica que realizei durante as sessões de formação.\n#ae2ep #epa #polosever #4eg",
+                         "autor":  "",
+                         "data":  "2026-12-11T15:04:23Z",
+                         "fotos":  [
+                                       "fotos/4161260663095296_3040275243008.jpg",
+                                       "fotos/4161260663095296_3040275324928.jpg",
+                                       "fotos/4161260663095296_3040275406848.jpg",
+                                       "fotos/4161260663095296_3040275529728.jpg",
+                                       "fotos/4161260663095296_3040275619840.jpg",
+                                       "fotos/4161260663095296_3040275668992.jpg",
+                                       "fotos/4161260663095296_3040275750912.jpg",
+                                       "fotos/4161260663095296_3040275841024.jpg",
+                                       "fotos/4161260663095296_3040275922944.jpg",
+                                       "fotos/4161260663095296_3040276234240.jpg",
+                                       "fotos/4161260663095296_3040277094400.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
+                     {
+                         "id":  "4161253411086336",
+                         "titulo":  "Atividades Educativas e Letivas Presenciais (AELP) na entidade VERA CRUZ com o Júnior RONALD RUBIO da equipa 4EG - Curso Profissional Instalador Térmico das Energias Renováveis.",
+                         "texto":  "O Júnior, RONALD, a realizar e praticar os seus conhecimentos.\n#ae2ep #epa #4eg",
+                         "autor":  "",
+                         "data":  "2026-12-11T14:57:11Z",
+                         "fotos":  [
+                                       "fotos/4161253411086336_3040265756672.jpg",
+                                       "fotos/4161253411086336_3040265838592.jpg",
+                                       "fotos/4161253411086336_3040265904128.jpg",
+                                       "fotos/4161253411086336_3040265928704.jpg",
+                                       "fotos/4161253411086336_3040265969664.jpg",
+                                       "fotos/4161253411086336_3040266059776.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4159808987684864",
                          "titulo":  "🔧 Sessão de Trabalho Presencial | EPEP",
@@ -608,38 +649,6 @@
                          "data":  "2026-11-26T16:16:10Z",
                          "fotos":  [
                                        "fotos/4139589652480000_3024370671616.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4139467471175680",
-                         "titulo":  "1.º BootCAMP – Eu faço a diferença | EQUIPA 4EN",
-                         "texto":  "Durante o primeiro Bootcamp, a equipa 4EN demonstrou espírito de entreajuda e colaboração ao identificar um trenó que necessitava de reparação. Com empenho e criatividade, os elementos da equipa uniram esforços para consertar o trenó, contribuindo para que este pudesse voltar a ser utilizado em segurança.\nEsta ação evidenciou não só as suas competências técnicas, mas também valores como a solidariedade, a responsabilidade e o trabalho em equipa, fundamentais para o sucesso de qualquer projeto.",
-                         "autor":  "",
-                         "data":  "2026-11-26T14:14:48Z",
-                         "fotos":  [
-                                       "fotos/4139467471175680_3024226336768.jpg",
-                                       "fotos/4139467471175680_3024226484224.jpg",
-                                       "fotos/4139467471175680_3024226492416.jpg",
-                                       "fotos/4139467471175680_3024228851712.jpg",
-                                       "fotos/4139467471175680_3024231407616.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4139384986787840",
-                         "titulo":  "1.º BootCAMP – Eu faço a diferença | EQUIPA T3AU",
-                         "texto":  "Neste primeiro BootCamp, os Juvenis da Equipa T3AU estão a desenvolver uma \"Caixa para Telemóveis\" com o objectivo de dotar o Espaço de Trabalho TA da mesma.\nEste projecto é uma solução à actual dinâmica de ocupação do Espaço de Trabalho, uma vez que, em vários momentos é utilizada por duas equipas em simultâneo.\nA Equipa também irá construir duas portas para serem aplicadas nas caixas.",
-                         "autor":  "",
-                         "data":  "2026-11-26T12:52:51Z",
-                         "fotos":  [
-                                       "fotos/4139384986787840_3024142778368.jpg",
-                                       "fotos/4139384986787840_3024142811136.jpg",
-                                       "fotos/4139384986787840_3024142827520.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
