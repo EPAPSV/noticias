@@ -1,10 +1,32 @@
 {
-    "atualizado":  "2026-12-14T10:55:00.9978224Z",
+    "atualizado":  "2026-12-14T11:00:00.4088899Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4161723524120576",
+                         "titulo":  "It\u0027s beginning to look a lot like Christmas...",
+                         "texto":  "Christmas loading.............\n#equipa4ep #equipa4eo #pólosevervouga",
+                         "autor":  "",
+                         "data":  "2026-12-11T22:44:12Z",
+                         "fotos":  [
+                                       "fotos/4161723524120576_3040756391936.jpg",
+                                       "fotos/4161723524120576_3040756416512.jpg",
+                                       "fotos/4161723524120576_3040756490240.jpg",
+                                       "fotos/4161723524120576_3040756506624.jpg",
+                                       "fotos/4161723524120576_3040756531200.jpg",
+                                       "fotos/4161723524120576_3040756555776.jpg",
+                                       "fotos/4161723524120576_3040756580352.jpg",
+                                       "fotos/4161723524120576_3040756613120.jpg",
+                                       "fotos/4161723524120576_3040756645888.jpg",
+                                       "fotos/4161723524120576_3040756654080.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4161621935505408",
                          "titulo":  "Atividades Educativas e Letivas Presenciais (AELP) na EPEP FFONSECA, com a júnior Jardeson Silva , da equipa 4EC - Curso Profissional de Técnico Eletrónica Automação e Comando.",
@@ -600,27 +622,6 @@
                                        "fotos/4140883798319104_3025477001216.jpg",
                                        "fotos/4140883798319104_3025477009408.jpg",
                                        "fotos/4140883798319104_3025477033984.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4140833712087040",
-                         "titulo":  "SkillLabs da equipa 4EM",
-                         "texto":  "",
-                         "autor":  "",
-                         "data":  "2026-11-27T12:52:02Z",
-                         "fotos":  [
-                                       "fotos/4140833712087040_3025295892480.jpg",
-                                       "fotos/4140833712087040_3025296072704.jpg",
-                                       "fotos/4140833712087040_3025296121856.jpg",
-                                       "fotos/4140833712087040_3025296187392.jpg",
-                                       "fotos/4140833712087040_3025296384000.jpg",
-                                       "fotos/4140833712087040_3025296572416.jpg",
-                                       "fotos/4140833712087040_3025296801792.jpg",
-                                       "fotos/4140833712087040_3025297244160.jpg",
-                                       "fotos/4140833712087040_3025297375232.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
