@@ -1,10 +1,43 @@
 {
-    "atualizado":  "2026-12-14T16:40:01.2353817Z",
+    "atualizado":  "2026-12-14T16:45:00.9319758Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4165696750223360",
+                         "titulo":  "Atividades Educativas e Letivas Presenciais (AELP) na entidade CLIMACOM , ASSISTÊNCIA TÉCNICA DE CLIMATIZAÇÃO LDA com os juniores André Carvalho , Mauro Dias e Lugmana Balde da Equipa 4EG Profissional Instalador Térmico das Energias Renováveis",
+                         "texto":  "Os juniores integrados as Equipas Profissionais da Entidade Madrinha da Equipa 4EG\n#ae2ep #epa #4eg",
+                         "autor":  "",
+                         "data":  "2026-12-14T16:31:15Z",
+                         "fotos":  [
+                                       "fotos/4165696750223360_3042422710272.jpg",
+                                       "fotos/4165696750223360_3042422980608.jpg",
+                                       "fotos/4165696750223360_3042423095296.jpg",
+                                       "fotos/4165696750223360_3042423177216.jpg",
+                                       "fotos/4165696750223360_3042423267328.jpg",
+                                       "fotos/4165696750223360_3042423463936.jpg",
+                                       "fotos/4165696750223360_3042424938496.jpg",
+                                       "fotos/4165696750223360_3042425077760.jpg",
+                                       "fotos/4165696750223360_3042425233408.jpg",
+                                       "fotos/4165696750223360_3042425675776.jpg",
+                                       "fotos/4165696750223360_3042425856000.jpg",
+                                       "fotos/4165696750223360_3042426044416.jpg",
+                                       "fotos/4165696750223360_3042426249216.jpg",
+                                       "fotos/4165696750223360_3042426445824.jpg",
+                                       "fotos/4165696750223360_3042428944384.jpg",
+                                       "fotos/4165696750223360_3042429419520.jpg",
+                                       "fotos/4165696750223360_3042429632512.jpg",
+                                       "fotos/4165696750223360_3042429927424.jpg",
+                                       "fotos/4165696750223360_3042430066688.jpg",
+                                       "fotos/4165696750223360_3042430312448.jpg",
+                                       "fotos/4165696750223360_3042430828544.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4161723524120576",
                          "titulo":  "It\u0027s beginning to look a lot like Christmas...",
@@ -96,6 +129,23 @@
                                        "fotos/4161253411086336_3040265928704.jpg",
                                        "fotos/4161253411086336_3040265969664.jpg",
                                        "fotos/4161253411086336_3040266059776.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
+                     {
+                         "id":  "4161249051787264",
+                         "titulo":  "Atividades Educativas e Letivas Presenciais (AELP) na entidade SANTOS \u0026 QUELHAS com o Júnior Abudo Darame da equipa 4EG - Curso Profissional Instalador Térmico das Energias Renováveis.",
+                         "texto":  "O Júnior, Abudo, comprometido e fazer cumprir o seu período de estágio .\nEle está integrado na entidade com autonomia e relacionamento com todos os seus pares como “profissional “.\nO seu projeto PAP já é o seu “dia a dia “ nas suas funções.\nO Júnior já está totalmente integrado.",
+                         "autor":  "",
+                         "data":  "2026-12-11T14:52:51Z",
+                         "fotos":  [
+                                       "fotos/4161249051787264_3040257818624.jpg",
+                                       "fotos/4161249051787264_3040258220032.jpg",
+                                       "fotos/4161249051787264_3040258514944.jpg",
+                                       "fotos/4161249051787264_3040258605056.jpg",
+                                       "fotos/4161249051787264_3040259088384.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
@@ -567,61 +617,6 @@
                                        "fotos/4141011555762176_3025496350720.jpg",
                                        "fotos/4141011555762176_3025496358912.jpg",
                                        "fotos/4141011555762176_3025496367104.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4141009756971008",
-                         "titulo":  "#diainternacionalpelaeliminaçãodaviolênciacontraasmulheres - 25 de novembro",
-                         "texto":  "No dia 12 de novembro, a equipa 4EQ participou numa sessão de sensibilização promovida no âmbito das comemorações do Dia Internacional pela Eliminação da Violência contra as Mulheres, integrada na parceria DAR VOZ.\nA atividade decorreu na Biblioteca Municipal de Sever do Vouga. Os juniores foram acompanhados pelas coach Ana Gonçalves.",
-                         "autor":  "",
-                         "data":  "2026-11-27T15:46:55Z",
-                         "fotos":  [
-                                       "fotos/4141009756971008_3025503191040.jpg",
-                                       "fotos/4141009756971008_3025503232000.jpg",
-                                       "fotos/4141009756971008_3025503264768.jpg",
-                                       "fotos/4141009756971008_3025503395840.jpg",
-                                       "fotos/4141009756971008_3025503404032.jpg",
-                                       "fotos/4141009756971008_3025503510528.jpg",
-                                       "fotos/4141009756971008_3025503518720.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4140883798319104",
-                         "titulo":  "SkillLabs Equipa 4EY",
-                         "texto":  "",
-                         "autor":  "",
-                         "data":  "2026-11-27T13:41:47Z",
-                         "fotos":  [
-                                       "fotos/4140883798319104_3025475993600.jpg",
-                                       "fotos/4140883798319104_3025476034560.jpg",
-                                       "fotos/4140883798319104_3025476059136.jpg",
-                                       "fotos/4140883798319104_3025476116480.jpg",
-                                       "fotos/4140883798319104_3025476165632.jpg",
-                                       "fotos/4140883798319104_3025476206592.jpg",
-                                       "fotos/4140883798319104_3025476222976.jpg",
-                                       "fotos/4140883798319104_3025476231168.jpg",
-                                       "fotos/4140883798319104_3025476239360.jpg",
-                                       "fotos/4140883798319104_3025476517888.jpg",
-                                       "fotos/4140883798319104_3025476526080.jpg",
-                                       "fotos/4140883798319104_3025476591616.jpg",
-                                       "fotos/4140883798319104_3025476608000.jpg",
-                                       "fotos/4140883798319104_3025476616192.jpg",
-                                       "fotos/4140883798319104_3025476665344.jpg",
-                                       "fotos/4140883798319104_3025476673536.jpg",
-                                       "fotos/4140883798319104_3025476706304.jpg",
-                                       "fotos/4140883798319104_3025476722688.jpg",
-                                       "fotos/4140883798319104_3025476870144.jpg",
-                                       "fotos/4140883798319104_3025476902912.jpg",
-                                       "fotos/4140883798319104_3025476993024.jpg",
-                                       "fotos/4140883798319104_3025477001216.jpg",
-                                       "fotos/4140883798319104_3025477009408.jpg",
-                                       "fotos/4140883798319104_3025477033984.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
