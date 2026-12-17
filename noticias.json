@@ -1,10 +1,34 @@
 {
-    "atualizado":  "2026-12-17T09:50:01.2972625Z",
+    "atualizado":  "2026-12-17T09:55:00.8507039Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4168697881034752",
+                         "titulo":  "Atividades Educativas e Letivas Presenciais (AELP) na entidade CLIMACOM , ASSISTÊNCIA TÉCNICA DE CLIMATIZAÇÃO LDA com os Juniores ANDRÉ CARVALHO , MAURO DIAS e LUGMANA BAKDE da equipa 4EG - Curso Profissional Instalador Térmico das Energias Renováveis.",
+                         "texto":  "Os juniores já está em “operação” como profissionais com as habilidades para o mercado de trabalho. Eles já possuem as aprendizagens essenciais para assumir do “namoro ao casamento “ com a Entidade Madrinha , CLIMACOM .\nOs projetos PAP em andamento e alinhados com o Plano de Concessão e Desenvolvimento de cada um segundo proposto.",
+                         "autor":  "",
+                         "data":  "2026-12-16T18:12:36Z",
+                         "fotos":  [
+                                       "fotos/4168697881034752_3045458485248.jpg",
+                                       "fotos/4168697881034752_3045458534400.jpg",
+                                       "fotos/4168697881034752_3045458821120.jpg",
+                                       "fotos/4168697881034752_3045458968576.jpg",
+                                       "fotos/4168697881034752_3045459107840.jpg",
+                                       "fotos/4168697881034752_3045459238912.jpg",
+                                       "fotos/4168697881034752_3045459378176.jpg",
+                                       "fotos/4168697881034752_3045459443712.jpg",
+                                       "fotos/4168697881034752_3045459509248.jpg",
+                                       "fotos/4168697881034752_3045459533824.jpg",
+                                       "fotos/4168697881034752_3045459640320.jpg",
+                                       "fotos/4168697881034752_3045459714048.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4165696750223360",
                          "titulo":  "Atividades Educativas e Letivas Presenciais (AELP) na entidade CLIMACOM , ASSISTÊNCIA TÉCNICA DE CLIMATIZAÇÃO LDA com os juniores André Carvalho , Mauro Dias e Lugmana Balde da Equipa 4EG Profissional Instalador Térmico das Energias Renováveis",
@@ -598,25 +622,6 @@
                                        "fotos/4141131192803328_3025624301568.jpg",
                                        "fotos/4141131192803328_3025624342528.jpg",
                                        "fotos/4141131192803328_3025624571904.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4141011555762176",
-                         "titulo":  "#equipa 4EP #aartedesoldar #oorgulhodebrilhar #1ºskilllabs",
-                         "texto":  "",
-                         "autor":  "",
-                         "data":  "2026-11-27T15:48:42Z",
-                         "fotos":  [
-                                       "fotos/4141011555762176_3025496203264.jpg",
-                                       "fotos/4141011555762176_3025496227840.jpg",
-                                       "fotos/4141011555762176_3025496276992.jpg",
-                                       "fotos/4141011555762176_3025496334336.jpg",
-                                       "fotos/4141011555762176_3025496350720.jpg",
-                                       "fotos/4141011555762176_3025496358912.jpg",
-                                       "fotos/4141011555762176_3025496367104.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
