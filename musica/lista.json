@@ -1,4 +1,14 @@
 {
-  "volume": 0.35,
-  "faixas": []
+  "volume": 0.3,
+  "faixas": [
+    "last-christmas.mp3",
+    "the-most-wonderful-day-of-the-year.mp3",
+    "deck-the-rooftop.mp3",
+    "merry-christmas-darling.mp3",
+    "jingle-bells.mp3",
+    "we-need-a-little-christmas.mp3",
+    "baby-it-s-cold-outside.mp3",
+    "o-holy-night.mp3",
+    "angels-we-have-heard-on-high.mp3"
+  ]
 }
