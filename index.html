@@ -58,12 +58,19 @@ body{font-family:Raleway,'Segoe UI',Arial,sans-serif;color:#fff}
 .prox{margin-top:18px;display:flex;flex-direction:column;gap:10px}
 .dia{display:flex;align-items:center;justify-content:space-between;background:rgba(0,0,0,.16);border-radius:13px;padding:8px 18px;font-size:26px;font-weight:600}
 .dia svg{width:46px;height:46px}.dia .nome{width:38%;text-align:left}.dia .mm{width:40%;text-align:right}
+#wn{position:absolute;left:1477px;top:204px;width:400px;text-align:center;text-shadow:0 3px 10px rgba(0,0,0,.25);display:none}
+#wn .dn{font-weight:900;font-size:98px;line-height:1}#wn .dm{font-weight:700;font-size:50px;margin-top:4px}
+#wn .sep{margin:26px auto}
+#wn img{width:335px;display:block;margin:0 auto;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+#wn .nt{font-weight:900;line-height:1.05;margin-top:18px}
+#wn .a{font-size:60px}#wn .b{font-size:32px;font-weight:600;margin:4px 0}#wn .c{font-size:48px;white-space:nowrap}#wn .d{font-size:70px;margin-top:6px}
 </style>
 </head>
 <body>
 <div id="palco">
   <div id="moldura"><div id="quadro"><div id="vazio">Escola Profissional de Aveiro – Pólo de Sever do Vouga</div><div id="progresso"></div></div></div>
   <div id="canto"><img src="logo-aeva.png" alt="AEVA · Escola Profissional de Aveiro"></div>
+  <div id="wn"><div class="dn" id="wn-dia"></div><div class="dm" id="wn-mes"></div><div class="sep"></div><img src="bola-natal.png" alt=""><div class="nt"><div class="a">Natal</div><div class="b">de</div><div class="c">SeVer no Pólo</div><div class="d">2026</div></div></div>
   <div id="w">
     <div id="hora">--:--</div><div id="diasemana"></div><div id="data"></div>
     <div class="sep"></div>
@@ -136,6 +143,11 @@ body{font-family:Raleway,'Segoe UI',Arial,sans-serif;color:#fff}
   ajustar(); addEventListener('resize',ajustar);
   function relogio(){
     var d = new Date();
+    var hoje = d.toLocaleDateString('en-CA',{timeZone:TZ});   // lateral de Natal: só no dia 2026-12-18
+    var nat = (hoje==='2026-12-18');
+    document.getElementById('wn').style.display = nat ? 'block' : 'none';
+    document.getElementById('w').style.display = nat ? 'none' : 'block';
+    if (nat){ document.getElementById('wn-dia').textContent = d.toLocaleDateString('pt-PT',{day:'numeric',timeZone:TZ}); document.getElementById('wn-mes').textContent = 'de '+cap(d.toLocaleDateString('pt-PT',{month:'long',timeZone:TZ})); }
     document.getElementById('hora').textContent = d.toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit',timeZone:TZ});
     document.getElementById('diasemana').textContent = cap(d.toLocaleDateString('pt-PT',{weekday:'long',timeZone:TZ}));
     document.getElementById('data').textContent = d.toLocaleDateString('pt-PT',{day:'numeric',month:'long',year:'numeric',timeZone:TZ});
