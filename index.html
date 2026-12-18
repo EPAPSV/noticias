@@ -235,6 +235,34 @@ body{font-family:Raleway,'Segoe UI',Arial,sans-serif;color:#fff}
       .then(function(){ if (primeira) mostrar(); });
   }
 
+  // ---------- música de fundo (opcional) ----------
+  // Lê musica/lista.json: {"volume":0.35,"faixas":["faixa1.mp3","faixa2.mp3"]}. Sem ficheiro ou sem faixas, não toca nada.
+  (function(){
+    var faixas = [], i = 0, falhas = 0, a = new Audio(), espera = false;
+    a.preload = 'auto';
+    function tocar(){
+      if (!faixas.length) return;
+      a.src = 'musica/' + encodeURIComponent(faixas[i]);
+      var p = a.play();
+      if (p && p.catch) p.catch(function(){ aguardarToque(); });
+    }
+    function seguinte(){ i = (i+1) % faixas.length; tocar(); }
+    function aguardarToque(){
+      if (espera) return; espera = true;   // o browser bloqueou o som automático: arranca ao primeiro toque/tecla
+      var go = function(){ espera = false; ['click','keydown','touchstart'].forEach(function(e){ removeEventListener(e, go); }); tocar(); };
+      ['click','keydown','touchstart'].forEach(function(e){ addEventListener(e, go); });
+    }
+    a.onended = function(){ falhas = 0; seguinte(); };
+    a.onerror = function(){ if (++falhas < faixas.length) seguinte(); };
+    fetch('musica/lista.json?t='+Date.now(), {cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw 0; return r.json(); })
+      .then(function(j){
+        faixas = (j && j.faixas) || [];
+        a.volume = Math.max(0, Math.min(1, j && j.volume != null ? j.volume : 0.35));
+        tocar();
+      }).catch(function(){});
+  })();
+
   carregar(true);
   setInterval(function(){ carregar(false); }, (cfg.recarregarMinutos||5)*60000);
   // recarregamento completo periódico (evita fugas de memória)
