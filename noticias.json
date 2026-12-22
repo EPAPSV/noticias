@@ -1,10 +1,37 @@
 {
-    "atualizado":  "2026-12-22T18:45:01.7642398Z",
+    "atualizado":  "2026-12-22T18:50:00.5983112Z",
     "config":  {
                    "segundos":  14,
                    "recarregarMinutos":  5
                },
     "noticias":  [
+                     {
+                         "id":  "4177421972307968",
+                         "titulo":  "T3AU_EPA_pSV_2026_2027_Natal",
+                         "texto":  "Os juvenis da equipa T3AU continuam a trabalhar para o Natal☃️☃️☃️☃️⛄⛄⛄⛄",
+                         "autor":  "",
+                         "data":  "2026-12-22T18:39:12Z",
+                         "fotos":  [
+                                       "fotos/4177421972307968_3051696717824.jpg",
+                                       "fotos/4177421972307968_3051696816128.jpg",
+                                       "fotos/4177421972307968_3051697053696.jpg",
+                                       "fotos/4177421972307968_3051697135616.jpg",
+                                       "fotos/4177421972307968_3051697283072.jpg",
+                                       "fotos/4177421972307968_3051697438720.jpg",
+                                       "fotos/4177421972307968_3051697577984.jpg",
+                                       "fotos/4177421972307968_3051697668096.jpg",
+                                       "fotos/4177421972307968_3051697938432.jpg",
+                                       "fotos/4177421972307968_3051698151424.jpg",
+                                       "fotos/4177421972307968_3051698241536.jpg",
+                                       "fotos/4177421972307968_3051698298880.jpg",
+                                       "fotos/4177421972307968_3051698380800.jpg",
+                                       "fotos/4177421972307968_3051698438144.jpg",
+                                       "fotos/4177421972307968_3051698601984.jpg"
+                                   ],
+                         "fixa":  false,
+                         "inicio":  "",
+                         "fim":  ""
+                     },
                      {
                          "id":  "4170175311101952",
                          "titulo":  "Visita á empresa ATENA",
@@ -597,19 +624,6 @@
                                        "fotos/4145486029037568_3027501768704.jpg",
                                        "fotos/4145486029037568_3027501776896.jpg",
                                        "fotos/4145486029037568_3027501785088.jpg"
-                                   ],
-                         "fixa":  false,
-                         "inicio":  "",
-                         "fim":  ""
-                     },
-                     {
-                         "id":  "4144960013033472",
-                         "titulo":  "\"Ver Para Além dos Olhos\" | Dia Internacional das Pessoas com Deficiência”",
-                         "texto":  "No âmbito das comemorações do Dia Internacional das Pessoas com Deficiência, celebrado a 3 de dezembro, os jovens do Pólo de Sever do Vouga realiza a atividade “Ver Para Além dos Olhos”, inspirada na história de vida de Jorge Pina, ex-pugilista que superou a perda da visão e se tornou um exemplo de resiliência e determinação.\nAo longo da atividade, os participantes exploraram o percurso de Jorge Pina através da consulta do site da Associação Jorge Pina e da visualização de um vídeo sobre a sua história. Posteriormente, realizaram momentos de reflexão e debate sobre temas como a inclusão, a superação de desafios, a igualdade de oportunidades e a valorização das capacidades de cada pessoa.\nComo resultado desta experiência, as equipas elaboraram trabalhos criativos em formato A3, incluindo mensagens de sensibilização, textos de reflexão, poemas e ilustrações, que serão posteriormente expostos no Pólo\nCom esta iniciativa, pretendeu-se promover uma maior consciencialização para os desafios enfrentados pelas pessoas com deficiência e reforçar valores de respeito, empatia e inclusão junto dos participantes.",
-                         "autor":  "",
-                         "data":  "2026-11-30T09:11:09Z",
-                         "fotos":  [
-                                       "fotos/4144960013033472_3026852298752.jpg"
                                    ],
                          "fixa":  false,
                          "inicio":  "",
